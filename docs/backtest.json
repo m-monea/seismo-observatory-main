@@ -1,1 +1,1 @@
-{"threshold_z": 2.5, "target_mag": 4.5, "large_events": 504, "hits_in_hot": 34, "hot_area_frac": 0.0001388888888888889, "hit_frac": 0.06746031746031746, "enrichment": 485.71428571428567}
+{"threshold_z": 2.5, "target_mag": 4.5, "large_events": 500, "hits_in_hot": 33, "hot_area_frac": 0.0001388888888888889, "hit_frac": 0.066, "enrichment": 475.20000000000005}
